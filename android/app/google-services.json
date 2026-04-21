@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "306095607636",
+    "project_id": "nutrisnap-app-1145e",
+    "storage_bucket": "nutrisnap-app-1145e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306095607636:android:acf8edd5a00017ca8382c1",
+        "android_client_info": {
+          "package_name": "com.example.nutrisnap_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "306095607636-jscn952rtm5np6num2nblajmn98msnus.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nutrisnap_flutter",
+            "certificate_hash": "ab5ff59daae55da2a9716ef016a8e5dcec6d3158"
+          }
+        },
+        {
+          "client_id": "306095607636-aqm2k767b0fqjkn4i21d27s9rotvvghk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvhA3q4EviiBUuaqQ2TfRb6ja7oEksoGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "306095607636-aqm2k767b0fqjkn4i21d27s9rotvvghk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "306095607636-t5ps0u7cbo3ajmhfq1rj5j8plu0k31n7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nutrisnapFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
